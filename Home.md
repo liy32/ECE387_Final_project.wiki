@@ -19,7 +19,5 @@ As background part mentioned, people could get saving on time is essential. How 
 
 Besides above function, this system can also be used as alerter when users encounter dangerous situation like robbing, they could take up sensor that measures heart rate, which also lead to a sharp change for measured value, then this system would be activated, produced sound could attract others' attention. 
 
-##How It Works
-
 
 
