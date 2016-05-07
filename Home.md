@@ -4,7 +4,7 @@
 ##Content:
 -[Introduction](https://github.com/liy32/ECE387_Final_project/wiki#introduction)
 
--[Background](https://github.com/liy32/ECE387_Final_project/wiki/Home/_edit#background)
+-[Background](https://github.com/liy32/ECE387_Final_project/wiki#background)
 
 -[Function](https://github.com/liy32/ECE387_Final_project/wiki/Home/_edit#function-of-safety-alarm-system)
 
