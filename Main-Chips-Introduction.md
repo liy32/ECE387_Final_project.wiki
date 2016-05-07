@@ -3,7 +3,8 @@ For safety alarm system, two main function is measure human's heart rate and get
 
 ###Content:
 -[GPS Module](https://github.com/liy32/ECE387_Final_project/wiki/Main-Chips-Introduction#gps-module)
-[Pulse Sensor](https://github.com/liy32/ECE387_Final_project/wiki/Main-Chips-Introduction#pulse-sensor)
+
+-[Pulse Sensor](https://github.com/liy32/ECE387_Final_project/wiki/Main-Chips-Introduction#pulse-sensor)
 ##How chips work
 ###GPS module
 GPS module, actually, it is a GPS receiver, which receives data from GPS satellites. The data received from each GPS satellites contains current location in longitude and latitude and time. So that GPS could calculate the moving speed. As a GPS module, it should receive signal fast enough to display location in a 2s time delay. Thus, the signal moves in a light speed to reach GPS receiver. In order to make data to be more accurate, the GPS receiver will receive data from at least four GPS satellites. The accuracy of GPS module could reach +/-10m. 
