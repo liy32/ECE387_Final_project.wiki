@@ -1,0 +1,2 @@
+###Existing Problem
+For the current safety alarm system, a existing problem is the coordinate of user's location can only display in serial monitor when some emergency situation happens. In order to make this system more reliable and rational, it is better to connect GPS module with prepaid phone or a APP so that when something happens, this phone could receive this message immediately. If so, user's friends or families could know this situation even though they are not together. 
