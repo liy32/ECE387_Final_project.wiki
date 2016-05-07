@@ -1,6 +1,13 @@
 # Safety Alarm System
 ![Safety Alarm System](http://i.imgur.com/8w6lFg7.jpg)
 
+##Content:
+-[Introduction](https://github.com/liy32/ECE387_Final_project/wiki#introduction)
+
+-[Background](https://github.com/liy32/ECE387_Final_project/wiki/Home/_edit#background)
+
+-[Function](https://github.com/liy32/ECE387_Final_project/wiki/Home/_edit#function-of-safety-alarm-system)
+
 ##Introduction
 My final project safety alarm system is an embedded system that used to test user's safety and health situation by measuring their heart rate. If their heart rate is over or below the normal standard which could be adjusted according to user's situation, a buzzer would produce sound to remind others and the user's current location will display in longitude and latitude. Thus, others could find this emergency situation immediately and the users on time. This safety alarm system consist of two main chips: GPS module and pulse sensor. Programmed function of system is based on microcontroller Arduino UNO. 
 
