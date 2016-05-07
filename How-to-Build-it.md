@@ -19,6 +19,8 @@ S---A0
 
 Pulse sensor should connect with analog pin in arduino.
 
+![pulse sensor](http://cdn.instructables.com/FX2/87YQ/HV3Q2UBI/FX287YQHV3Q2UBI.MEDIUM.jpg)
+
 Buzzer(Arduino 2):
 
 +---10
