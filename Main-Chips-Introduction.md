@@ -21,6 +21,10 @@ More information about GPS module are listed in this website:[GPS module](http:/
 ###Pulse Sensor
 Pulse sensor is to measure human's heart rate. It consist of an infrared transmitter and an infrared receiver. Put this sensor on the finger while measuring, When the heart pumps, blood pressure rises sharply, and so does the amount of infrared light from the emitter that gets reflected back to the detector. The detector passes more current when it receives more light, which in turn causes a voltage drop to enter the amplifier circuitry.In Arduino, we use this voltage drop to calculate user's BPM and displayed in the serial monitor. More information are in this website: [Pulse sensor](http://pulsesensor.com/pages/pulse-sensor-amped-arduino-v1dot1)
 
+The raw data received is shown below, every peak means a heart beat. 
+
+![Raw data](http://cdn.shopify.com/s/files/1/0100/6632/files/Thresh_03_grande.jpg?10)
+
 ![Pulse sensor](http://cdn.shopify.com/s/files/1/0100/6632/products/PulseSensorAmpedFinger-web_2_1024x1024.jpg?v=1348514131)
 
 ![Pulse sensor](http://www.raviyp.com/images/hrtbt.jpg)
