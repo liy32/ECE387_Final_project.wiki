@@ -25,7 +25,7 @@ Buzzer(Arduino 2):
 
 GND---GND
 
-To use Arduino 2 to control Arduino 1, connect their pin 8 with each other
+To use Arduino 2 to control Arduino 1, pulse sensor will disable PWM output on pin 3 and 11, so connect their pin 8 with each other. 
 
 pin8(Arduino 2)---pin8(Arduino 1)
 
