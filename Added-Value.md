@@ -28,6 +28,9 @@ About GPS module, I use two libraries: SoftwareSerial.h and TinyGPS.h, which cou
 
 In order to let Arduino with GPS module is controlled by Arduino with pulse sensor, I connect pin 8 of two Arduino. When BPM is smaller than 60 or larger than 120, it will send a HIGH signal to pin 8 as output, otherwise will send LOW signal. 
 
+
+        `pinMode(gps,OUTPUT);`
+
         if(BPM<60){  
         digitalWrite(gps,HIGH);  
         }
