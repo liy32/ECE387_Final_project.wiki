@@ -41,8 +41,12 @@ In order to let Arduino with GPS module is controlled by Arduino with pulse sens
         }
 
 Then in Arduino for GPS, pin 8 as input, receive this signal. Using digitalRead() to get signal of input pin 8, if it is high, which means BPM beyond normal range, then display coordinate in serial monitor. 
+  
+`pinMode(gpspin,INPUT);`
 
-        if(gpsstate==HIGH){
+`gpsstate=digitalRead(gpspin);`
+        
+            if(gpsstate==HIGH){
             Serial.println("Emergency Situation!");
             gps.get_position(&lat, &lon, &age);
             Serial.print("Lat/Long(10^-5 deg): "); Serial.print(lat); Serial.print(", "); Serial.print(lon); 
